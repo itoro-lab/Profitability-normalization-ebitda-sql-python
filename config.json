@@ -1,0 +1,8 @@
+{
+  "db_path": "finanzas_operativas.db",
+  "producto_foco": "P03",
+  "periodo_inicio_analisis": "2025-08",
+  "monto_one_off_centro_oct": 45000.0,
+  "umbrales_sensibilidad_precio": [0.0, 0.03, 0.05, 0.08],
+  "margen_bruto_min_alerta_pct": 5.0
+}
