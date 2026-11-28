@@ -10,7 +10,7 @@ Flujo reproducible de análisis financiero orientado a evaluar calidad de datos,
 
 ## Salidas visuales y análisis
 ### Evolución de margen bruto mensual (`P03`), EBITDA reportado vs. normalizado (Sucursal Centro) y sensibilidad anual de margen bruto por alza de precio (`P03`)
-![Infografía del análisis financiero](output/resumen_analisis.jpeg)
+![Infografía del análisis financiero](outputs/resumen_analisis.jpeg)
 
 ## Estructura del proyecto
 - `config.json`: Parámetros y supuestos financieros configurables.
