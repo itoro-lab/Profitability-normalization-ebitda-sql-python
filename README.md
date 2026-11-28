@@ -9,14 +9,8 @@ Flujo reproducible de análisis financiero orientado a evaluar calidad de datos,
 - **Sensibilidad de precios:** Simulación del impacto anual en margen bruto ante distintos escenarios de ajuste de precio en el producto foco.
 
 ## Salidas visuales y análisis
-### 1. Evolución de margen bruto mensual (`P03`)
-![Evolución de Margen Bruto P03](outputs/linea_margen_p03.png)
-
-### 2. EBITDA reportado vs. normalizado (Sucursal Centro)
-![EBITDA Reportado vs Normalizado Centro](outputs/barras_ebitda_centro.png)
-
-### 3. Sensibilidad anual de margen bruto por alza de precio (`P03`)
-![Sensibilidad de Precios P03](outputs/barras_sensibilidad_p03.png)
+### Evolución de margen bruto mensual (`P03`), EBITDA reportado vs. normalizado (Sucursal Centro) y sensibilidad anual de margen bruto por alza de precio (`P03`)
+![Infografía del análisis financiero](output/resumen_analisis.jpeg)
 
 ## Estructura del proyecto
 - `config.json`: Parámetros y supuestos financieros configurables.
