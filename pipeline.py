@@ -5,6 +5,14 @@ import pandas as pd
 
 from generar_bd import construir_base
 from tests_financieros import validar_transacciones_limpias
+from visualizaciones import (
+    exportar_tablas,
+    graficar_ebitda_normalizado,
+    graficar_margen_producto,
+    graficar_sensibilidad_precios,
+)
+
+
 
 
 def cargar_config(ruta: str = "config.json") -> dict:
@@ -157,6 +165,20 @@ def ejecutar_pipeline(config: dict) -> None:
 
     print(f"\n--- 4. Sensibilidad Anual de Margen Bruto ({config['producto_foco']}) ---")
     print(pd.DataFrame(sens).to_string(index=False))
+
+    df_sens = pd.DataFrame(sens)
+    print(f"\n--- 4. Sensibilidad Anual de Margen Bruto ({config['producto_foco']}) ---")
+    print(df_sens.to_string(index=False))
+
+    # Exportar tablas y generar gráficos en outputs/
+    df_prod_meta = df_prod[df_prod["producto_id"] == config["producto_foco"]]
+    margen_obj_pct = float(df_prod_meta["margen_objetivo"].iloc[0]) * 100
+
+    exportar_tablas(comp, ebitda, df_sens)
+    graficar_margen_producto(comp, config["producto_foco"], margen_obj_pct)
+    graficar_ebitda_normalizado(ebitda, sucursal="Centro")
+    graficar_sensibilidad_precios(df_sens, config["producto_foco"])
+
 
 
 if __name__ == "__main__":
