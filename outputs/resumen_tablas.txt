@@ -1,0 +1,96 @@
+=== TABLA 1: REAL VS. PRESUPUESTO ===
+periodo producto_id          nombre_producto  ingreso_real   mb_real  ingreso_ppto  margen_bruto_ppto  desvio_mb  mb_pct_real
+2025-01         P01     Insumos Industriales     928600.92 297446.15     205674.88           65815.96  231630.19        32.03
+2025-01         P02 Mantenimiento Preventivo     711287.54 317581.98     191848.42           86331.79  231250.19        44.65
+2025-01         P03   Equipos Especializados     588065.94 146487.11     217599.52           54399.88   92087.23        24.91
+2025-01         P04       Repuestos Críticos     585239.96 221421.83     221086.39           84012.83  137409.00        37.83
+2025-02         P01     Insumos Industriales     795437.47 255286.46     187526.51           60008.48  195277.98        32.09
+2025-02         P02 Mantenimiento Preventivo     987100.27 443574.26     227188.98          102235.04  341339.22        44.94
+2025-02         P03   Equipos Especializados     701457.06 171641.10     181083.61           45270.90  126370.20        24.47
+2025-02         P04       Repuestos Críticos     896206.30 339019.86     208963.70           79406.21  259613.65        37.83
+2025-03         P01     Insumos Industriales     779847.95 249746.53     199860.98           63955.51  185791.02        32.03
+2025-03         P02 Mantenimiento Preventivo     566768.74 253566.87     224418.18          100988.18  152578.69        44.74
+2025-03         P03   Equipos Especializados     984154.01 250685.76     198765.64           49691.41  200994.35        25.47
+2025-03         P04       Repuestos Críticos     664804.26 249790.41     229608.43           87251.20  162539.21        37.57
+2025-04         P01     Insumos Industriales     827541.23 267885.01     215697.21           69023.11  198861.90        32.37
+2025-04         P02 Mantenimiento Preventivo     713039.21 321974.36     227633.60          102435.12  219539.24        45.16
+2025-04         P03   Equipos Especializados     625692.60 154042.10     239360.44           59840.11   94201.99        24.62
+2025-04         P04       Repuestos Críticos     690178.63 259590.66     220749.50           83884.81  175705.85        37.61
+2025-05         P01     Insumos Industriales     787356.20 249170.42     239097.02           76511.05  172659.37        31.65
+2025-05         P02 Mantenimiento Preventivo     793326.93 357474.89     181730.18           81778.58  275696.31        45.06
+2025-05         P03   Equipos Especializados     763568.18 190476.41     200288.40           50072.10  140404.31        24.95
+2025-05         P04       Repuestos Críticos     778399.04 294549.14     186471.20           70859.05  223690.09        37.84
+2025-06         P01     Insumos Industriales     773238.10 250035.34     195738.30           62636.25  187399.09        32.34
+2025-06         P02 Mantenimiento Preventivo     775685.72 347039.98     230333.27          103649.97  243390.01        44.74
+2025-06         P03   Equipos Especializados     697626.28 176326.95     181939.40           45484.85  130842.10        25.28
+2025-06         P04       Repuestos Críticos     618477.87 233618.44     211210.98           80260.17  153358.27        37.77
+2025-07         P01     Insumos Industriales     825680.32 263765.43     214027.72           68488.87  195276.56        31.95
+2025-07         P02 Mantenimiento Preventivo     783760.61 352442.82     213669.07           96151.08  256291.74        44.97
+2025-07         P03   Equipos Especializados     893756.38 218983.59     208517.82           52129.46  166854.13        24.50
+2025-07         P04       Repuestos Críticos     731585.76 280294.42     227436.18           86425.75  193868.67        38.31
+2025-08         P01     Insumos Industriales     603497.95 192216.13     188012.59           60164.03  132052.10        31.85
+2025-08         P02 Mantenimiento Preventivo     680891.34 307661.76     198634.62           89385.58  218276.18        45.19
+2025-08         P03   Equipos Especializados     535370.91  78940.02     216943.56           54235.89   24704.13        14.74
+2025-08         P04       Repuestos Críticos     590370.59 221308.24     221457.08           84153.69  137154.55        37.49
+2025-09         P01     Insumos Industriales     561662.30 176665.29     204248.91           65359.65  111305.64        31.45
+2025-09         P02 Mantenimiento Preventivo     597286.50 268748.46     232522.28          104635.02  164113.44        44.99
+2025-09         P03   Equipos Especializados     765841.57 113110.06     204929.60           51232.40   61877.66        14.77
+2025-09         P04       Repuestos Críticos     636700.00 239480.85     204166.57           77583.30  161897.55        37.61
+2025-10         P01     Insumos Industriales     690849.87 219881.92     182172.44           58295.18  161586.74        31.83
+2025-10         P02 Mantenimiento Preventivo     725865.83 326049.15     213068.48           95880.82  230168.33        44.92
+2025-10         P03   Equipos Especializados     730229.08 109252.15     222520.85           55630.21   53621.94        14.96
+2025-10         P04       Repuestos Críticos     781823.80 298590.45     186866.29           71009.19  227581.26        38.19
+2025-11         P01     Insumos Industriales     843396.34 266950.27     198325.97           63464.31  203485.96        31.65
+2025-11         P02 Mantenimiento Preventivo     950248.13 431825.40     226875.42          102093.94  329731.46        45.44
+2025-11         P03   Equipos Especializados     876359.55 125503.65     201955.17           50488.79   75014.86        14.32
+2025-11         P04       Repuestos Críticos     689940.75 265293.91     194496.15           73908.54  191385.37        38.45
+2025-12         P01     Insumos Industriales     506201.45 163886.00     220332.04           70506.25   93379.75        32.38
+2025-12         P02 Mantenimiento Preventivo     825040.68 371927.51     191805.53           86312.49  285615.02        45.08
+2025-12         P03   Equipos Especializados     769198.56 110904.61     233739.18           58434.79   52469.82        14.42
+2025-12         P04       Repuestos Críticos     788759.71 300148.50     186335.90           70807.64  229340.86        38.05
+
+=== TABLA 2: EBITDA REPORTADO VS. NORMALIZADO ===
+periodo sucursal  margen_bruto  gasto_opex                              observacion  es_one_off  opex_normalizado  ebitda_reportado  ebitda_normalizado
+2025-01   Centro     342969.20    22292.62                         Operacion normal       False          22292.62         320676.58           320676.58
+2025-01    Norte     292641.49    18779.39                         Operacion normal       False          18779.39         273862.10           273862.10
+2025-01      Sur     347326.38    18415.05                         Operacion normal       False          18415.05         328911.33           328911.33
+2025-02   Centro     403591.71    19694.99                         Operacion normal       False          19694.99         383896.72           383896.72
+2025-02    Norte     400334.39    19987.25                         Operacion normal       False          19987.25         380347.14           380347.14
+2025-02      Sur     405595.58    21330.96                         Operacion normal       False          21330.96         384264.62           384264.62
+2025-03   Centro     378739.36    21197.26                         Operacion normal       False          21197.26         357542.10           357542.10
+2025-03    Norte     281602.44    22382.50                         Operacion normal       False          22382.50         259219.94           259219.94
+2025-03      Sur     343447.77    23586.16                         Operacion normal       False          23586.16         319861.61           319861.61
+2025-04   Centro     340227.07    20168.79                         Operacion normal       False          20168.79         320058.28           320058.28
+2025-04    Norte     344886.94    23708.66                         Operacion normal       False          23708.66         321178.28           321178.28
+2025-04      Sur     318378.12    22666.08                         Operacion normal       False          22666.08         295712.04           295712.04
+2025-05   Centro     377046.91    23357.79                         Operacion normal       False          23357.79         353689.12           353689.12
+2025-05    Norte     306335.86    22432.81                         Operacion normal       False          22432.81         283903.05           283903.05
+2025-05      Sur     408288.09    20687.66                         Operacion normal       False          20687.66         387600.43           387600.43
+2025-06   Centro     388393.02    20494.65                         Operacion normal       False          20494.65         367898.37           367898.37
+2025-06    Norte     314129.88    21182.84                         Operacion normal       False          21182.84         292947.04           292947.04
+2025-06      Sur     304497.81    23102.26                         Operacion normal       False          23102.26         281395.55           281395.55
+2025-07   Centro     393766.91    19438.25                         Operacion normal       False          19438.25         374328.66           374328.66
+2025-07    Norte     339098.04    19378.21                         Operacion normal       False          19378.21         319719.83           319719.83
+2025-07      Sur     382621.31    20235.63                         Operacion normal       False          20235.63         362385.68           362385.68
+2025-08   Centro     207068.66    21366.04                         Operacion normal       False          21366.04         185702.62           185702.62
+2025-08    Norte     302205.93    19382.06                         Operacion normal       False          19382.06         282823.87           282823.87
+2025-08      Sur     290851.56    18806.94                         Operacion normal       False          18806.94         272044.62           272044.62
+2025-09   Centro     275687.11    23480.67                         Operacion normal       False          23480.67         252206.44           252206.44
+2025-09    Norte     268236.38    19921.12                         Operacion normal       False          19921.12         248315.26           248315.26
+2025-09      Sur     254081.17    20455.35                         Operacion normal       False          20455.35         233625.82           233625.82
+2025-10   Centro     329293.53    63680.77 Indemnizacion y reestructuracion puntual        True          18680.77         265612.76           310612.76
+2025-10    Norte     337468.45    22489.40                         Operacion normal       False          22489.40         314979.05           314979.05
+2025-10      Sur     287011.69    19485.39                         Operacion normal       False          19485.39         267526.30           267526.30
+2025-11   Centro     371980.99    22577.96                         Operacion normal       False          22577.96         349403.03           349403.03
+2025-11    Norte     347683.83    22844.07                         Operacion normal       False          22844.07         324839.76           324839.76
+2025-11      Sur     369908.41    20316.94                         Operacion normal       False          20316.94         349591.47           349591.47
+2025-12   Centro     303377.02    23463.86                         Operacion normal       False          23463.86         279913.16           279913.16
+2025-12    Norte     293052.71    23726.38                         Operacion normal       False          23726.38         269326.33           269326.33
+2025-12      Sur     350436.89    23773.80                         Operacion normal       False          23773.80         326663.09           326663.09
+
+=== TABLA 3: SENSIBILIDAD DE PRECIOS ===
+alza_precio  ingreso_anual  margen_bruto_anual  ganancia_marginal_mb
+         0%     8931320.12          1846353.51                  0.00
+         3%     9199259.72          2114293.11             267939.60
+         5%     9377886.13          2292919.52             446566.01
+         8%     9645825.73          2560859.12             714505.61
